@@ -1,8 +1,8 @@
-## Visión del proyecto El Roble
+## Visión del proyecto Vallarta
 
-La aplicación de ventas surge de un proceso de Roble, el cual se conoce como venta de productos en puerta. Actualmente este proceso se realiza con formularios que se son llenados a mano, volviendo el proceso muy tardado en cuanto a entregas administrativas así como el registro de información de los compradores. Se espera que con la aplicación "AppVentas" (la cual se enfoca en la parte del proceso de ventas y supervisión), además de las aplicación "[Cobranza](https://github.com/QuiubApps/App-Cobranza)" siendo parte del proyecto general, logren agilizar el proceso, el registro de las compras y de los clientes que realizan estás compras, mediante formularios digitales que puedan subirse a una aplicación centralizada "[Administrativo]()" para que los administrativos puedan revisar dichos registros.
+La aplicación surge ya que el cual software es muy complicado para los meseros. Actualmente los meseros utilizand comandas que se son llenados a mano, volviendo el proceso muy tardado en cuanto a entregas administrativas así como el registro de información. Se espera que con la aplicación "Vallarta" logren agilizar el proceso, el registro de las comandas del restaurant.
 
-Esta aplicación reducirá el tiempo en el que la información llega a los administrativos, así como evitar perdida de información necesaria para la toma de decisiones. Los usuarios podrán mantener su pool de formularios para subirlos en cualquier momento con un servicio de internet.
+Esta aplicación reducirá el tiempo en el que la información llega a los administrativos, así como evitar perdida de información necesaria para la toma de decisiones.
 
 El equipo tomo tiempo para mapear los sintomas y las causas raíz de los dolores del proceso actual experimenta.
 
