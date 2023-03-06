@@ -8,7 +8,7 @@ Las herramientas que se han elegido para el desarrollo son las establecidad por 
 
 * Github.
 * Flutter.
-* (Falta para pruebas unitarias).
+* (TODO: Falta para pruebas unitarias).
 * Visual Studio Code.
 * Firebase.
 * Se montara en las tabletas de la empresa.
